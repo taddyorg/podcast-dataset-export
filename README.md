@@ -1,6 +1,6 @@
 # Taddy API Podcast Dataset Sample
 
-This sample contains 11,361 podcasts and 10,000 episodes from the Taddy Podcast API Dataset. The full dataset contains 4+ million podcasts and 180+ million episodes and is ~80GB in size.
+This sample contains 11,361 podcasts and 10,000 episodes from the Taddy Podcast API Dataset. The full dataset contains 4+ million podcasts and 200+ million episodes and is ~80GB in size.
 
 If you want to purchase the full dataset, please contact [danny@taddy.org](mailto:danny@taddy.org).
 
