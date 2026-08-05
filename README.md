@@ -67,7 +67,7 @@ CREATE TABLE podcastepisode (
     subtitle text,
     audio_url text,
     video_url text,
-    file_length integer,
+    file_length bigint,
     file_type character varying(255),
     duration integer,
     season_number integer,
